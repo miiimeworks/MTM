@@ -27,17 +27,19 @@ It is particularly useful in development and testing environments, or wherever t
    - 자신(MTM)을 목록에 포함할지 여부를 INI로 제어 가능.
 
 2. Trace Monitor (Traces pane)
-   - Automatically detects three types of traces left by the launcher on the host.
-     	- BAKK : `*_bakk` backup folders under AppData and user profile paths.  
+   - Automatically detects four types of traces left by the launcher on the host.
+     	- BAKK : `*_bakk` backup folders under AppData and user profile paths (nested ones included, up to 8 levels).  
      	- TEMP : Temporary session folders matching `%TEMP%\MIIIME_*`.
+     	- SNAP : `%TEMP%\MIIIMESnap_*` host-value snapshot folders (crash remnants of SharedClean). Clean deletes the folder only; use MLS for leftover registry values.
      	- ENV : `_MIIIMEEnv` environment directory.
    - Distinguishes each trace's ownership status as Active or Orphan.  
    - Cleans selected trace items — includes retry logic for locked resources.  
 
   [트레이스 모니터]
-   - 런처가 호스트에 남긴 3가지 유형의 흔적을 자동 탐지.
-     	- BAKK : AppData 및 사용자 프로파일 경로의 `*_bakk` 백업 폴더.
+   - 런처가 호스트에 남긴 4가지 유형의 흔적을 자동 탐지.
+     	- BAKK : AppData 및 사용자 프로파일 경로의 `*_bakk` 백업 폴더 (중첩 폴더 포함, 8단계까지).
      	- TEMP : `%TEMP%\MIIIME_*` 임시 세션 폴더.
+     	- SNAP : `%TEMP%\MIIIMESnap_*` 호스트 값 스냅샷 폴더 (SharedClean 크래시 잔재). 정리는 폴더 삭제만 하며, 레지스트리 잔재 값은 MLS 를 사용.
      	- ENV : `_MIIIMEEnv` 환경 디렉토리.
    - 각 흔적의 소유 프로세스 상태를 Active / Orphan 으로 구분 표시.
    - 선택 항목 정리 (Clean) — 재시도 로직 포함.
@@ -93,4 +95,4 @@ This is a private project. No technical support is provided.
 Developer	: MIIIME 
 Website		: https://www.miiime.com 
 GitHub		: @miiimeworks 
-Update		: 2026.03.15
+Update		: 2026.11.06
