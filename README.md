@@ -140,7 +140,8 @@ MIIIMEToolsManager/
 > This Program was created with AutoIt. Some antivirus programs may incorrectly detect it as a virus.  
 > 본 프로그램은 AutoIt으로 제작되었습니다. 일부 백신이 바이러스로 오진 할 수 있습니다. 
 
-**File Checksum (SHA-256) :** `9861a7a3c24b96fcc460faccf6274b858d360982ae9918b9f8317dace82dc7dc`
+**File Checksum (SHA-256) :** `9861a7a3c24b96fcc460faccf6274b858d360982ae9918b9f8317dace82dc7dc`  
+**Archive Password (False-positive prevention) :** `miiime.com`  
 
 ---
 
