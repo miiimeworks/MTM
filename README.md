@@ -10,7 +10,7 @@ MIIIMEManager · 미메매니저<br>
 <img width="559" height="136" alt="001" src="https://github.com/miiimeworks/M4T/blob/main/4bit_Enhanced/Id/Neon/4b_136_1_G.png?raw=true" style="margin-top: 20px; margin-bottom: 20px;">
 <br>
 
-It is an auxiliary management tool for MIIIMEHybridLauncher.  
+It is an auxiliary management tool for MIIIME Hybrid Launcher.  
 It monitors active launcher processes and their host-side traces, and lets you terminate or clean them.
 It is particularly useful in development and testing environments, or wherever the launcher is used intensively.
 
