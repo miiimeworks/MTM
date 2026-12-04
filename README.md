@@ -1,6 +1,6 @@
 # MIIIME Tools Manager (MTM™)
 
-MIIIMEManager · 미메매니저<br>
+MIIIMEManager · 미메매니저 · ミメマネージャー<br>
 
 ![OS](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows&style=flat-square)
 [![Language](https://img.shields.io/badge/Language-AutoIt-orange?logo=autoit&style=flat-square)](https://www.autoitscript.com/site/)
