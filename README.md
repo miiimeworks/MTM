@@ -118,11 +118,12 @@ It is particularly useful in development and testing environments, or wherever t
 
 ```text
 MIIIMEToolsManager/
-  ├─ MIIIMEToolsManager.exe      # Executable / 실행 파일
-  ├─ MIIIMEToolsManager.ini      # Configuration file / 설정 파일
-  ├─ MIIIMEToolsManager.log      # Runtime log / 로그 파일 (활성 시 생성)
-  └─ Loc/
-      └─ Kr.ini                  # Korean language file (optional) / 한국어 언어 파일 (선택)
+  	├─ MIIIMEToolsManager.exe      	# Executable / 실행 파일
+  	├─ MIIIMEToolsManager.ini      	# Configuration file / 설정 파일
+  	├─ MIIIMEToolsManager.log      	# Runtime log / 로그 파일 (활성 시 생성)
+	├─Loc/
+	│	└─ Kr.ini               	# Korean language file (optional) / 한국어 언어 파일 (선택)
+	└─ Set/                       	# Original.ini (optional) / 원본 설정 파일 (선택)
 ```
 
 ---
@@ -166,4 +167,4 @@ This is a **private project**. No technical support is provided.
 <img width="64" height="64" alt="002" src="https://github.com/miiimeworks/M4T/blob/main/4bit_Brutal/Logo/Neon/4b_Mium_64_0_G.png?raw=true">  
 <br>
 <br>
-<br>
+<br>

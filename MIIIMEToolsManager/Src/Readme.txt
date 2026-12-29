@@ -75,9 +75,9 @@ It is particularly useful in development and testing environments, or wherever t
 	├─ MIIIMEToolsManager.exe   	# Executable / 실행 파일
 	├─ MIIIMEToolsManager.ini   	# Configuration file / 설정 파일
 	├─ MIIIMEToolsManager.log   	# Runtime log / 로그 파일 (활성 시 생성)
-	└─ Loc/
-		└─ Kr.ini               		# Korean language file (optional) / 한국어 언어 파일 (선택)
-
+	├─Loc/
+	│	└─ Kr.ini               		# Korean language file (optional) / 한국어 언어 파일 (선택)
+	└─ Set/                       		# Original.ini (optional) / 원본 설정 파일 (선택)
 ______________________________________________________________________________________________________________________
 
 This program was created with AutoIt. Some antivirus programs may incorrectly detect it as a virus.
